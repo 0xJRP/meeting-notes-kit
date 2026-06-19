@@ -1,0 +1,35 @@
+{
+  "name": "meeting-notes-kit",
+  "version": "1.0.0",
+  "description": "Drop in a meeting transcript (or notetaker export) and get a clean summary, the decisions made, and a list of action items with owners and due dates. Claude reads the transcript and DRAFTS the follow-ups for you: a recap email to attendees and a task entry per action item. You approve before a single email goes out or a single task is created. Read-only / draft-first by default; nothing sends, writes, or charges without an explicit tap. The transcript stays on your machine.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rabbithole Consulting",
+  "homepage": "https://rabbithole.consulting",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0xJRP/meeting-notes-kit.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "meeting-notes": "src/cli.js"
+  },
+  "scripts": {
+    "setup": "node src/setup.js",
+    "dryrun": "node src/cli.js dryrun",
+    "notes": "node src/cli.js notes",
+    "email": "node src/cli.js email",
+    "tasks": "node src/cli.js tasks",
+    "mcp": "node src/mcp-server.js",
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.105.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "nodemailer": "^9.0.1",
+    "zod": "^4.0.0"
+  }
+}

@@ -1,0 +1,34 @@
+Weekly Product Sync - Tuesday, June 16
+Attendees: Jordan Avery (jordan@example.com), Priya Nair (priya@example.com), Marcus Bell (marcus@example.com), Dana Cho (dana@example.com)
+
+Jordan: Okay, let's get going. First up, the onboarding redesign. Priya, where are we?
+
+Priya: The new three-step flow is built and behind a flag. I ran it past five customers last week and four of them got through without help, which is way up from where we were. The one who stalled hit the billing screen and bounced.
+
+Marcus: That billing screen has been a problem for a while. Do we know why?
+
+Priya: It asks for a card before they've seen any value. I think we move the card capture to the end, after the first project is created.
+
+Jordan: I agree with that. Let's make the decision now: we move card capture to after first-project creation. Priya, can you own the spec for that?
+
+Priya: Yes, I'll have the spec ready by Friday.
+
+Jordan: Great. Marcus, can you size the engineering work once the spec lands?
+
+Marcus: Sure. I'll get an estimate back to Jordan by next Wednesday, assuming the spec is in Friday.
+
+Jordan: Good. Next, the data pipeline. Dana?
+
+Dana: The nightly job has been failing intermittently - about one run in five. It's a timeout on the enrichment step. I have a fix but it needs a review before it ships.
+
+Jordan: Who can review it?
+
+Marcus: I can review it. Send it over, Dana, and I'll get to it by Thursday.
+
+Dana: Will do. I'll open the PR today.
+
+Jordan: One more thing - we said last month we'd decide whether to sunset the legacy CSV export. I don't think we have enough usage data yet, so let's hold that decision until we've pulled the numbers. Dana, can you pull last quarter's export usage before our next sync?
+
+Dana: Yes, I'll have that ready for next week.
+
+Jordan: Perfect. And we are NOT committing to a launch date for the onboarding redesign today - that depends on Marcus's estimate. Let's revisit next week. Thanks everyone.
